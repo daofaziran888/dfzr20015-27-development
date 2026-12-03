@@ -151,3 +151,37 @@ body main {
   max-width: 620px;
   padding-bottom: max(42px, env(safe-area-inset-bottom));
 }
+.desk-nav {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.desk-nav a {
+  float: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+.desk-nav a.desk-nav-primary {
+  background: var(--accent);
+  color: #fff;
+}
+@media (max-width: 520px) {
+  .desk-nav {
+    justify-content: stretch;
+  }
+  .desk-nav a {
+    flex: 1 1 auto;
+    justify-content: center;
+    text-align: center;
+  }
+}

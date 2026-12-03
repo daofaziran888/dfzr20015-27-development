@@ -253,3 +253,36 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+
+/* 收割测产 → 样方核认工作台入口横幅 */
+.harvest-verify-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 4px 0 14px;
+  padding: 12px 16px;
+  border: 1px solid #9fd8bb;
+  border-left: 5px solid #175849;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #eaf4ee, #f7fbf8);
+  color: #234036;
+  font-size: 13px;
+  line-height: 1.7;
+  text-decoration: none;
+}
+.harvest-verify-banner strong { color: #175849; margin-right: 6px; }
+.harvest-verify-banner em {
+  font-style: normal;
+  font-weight: 700;
+  color: #fff;
+  background: #175849;
+  border-radius: 999px;
+  padding: 8px 16px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.harvest-verify-banner:hover em { background: #1d6b57; }

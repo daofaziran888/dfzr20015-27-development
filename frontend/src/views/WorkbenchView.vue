@@ -15,6 +15,20 @@
       </div>
     </header>
 
+    <RouterLink
+      v-if="meta.key === 'harvest'"
+      class="harvest-verify-banner"
+      data-testid="goto-harvest-verify"
+      to="/harvest-verify"
+    >
+      <span>
+        <strong>样方核认工作台</strong>
+        ：手机端核认水淹/真正零实收（已确认称重或现场说明）、为尚未过磅样方登记实收缺报说明并显示待报、
+        保留有效复称的旧称重与新结果来源、确认汇总时补发同机迟到复称，并由总结报告关联缺报说明后开放复核。
+      </span>
+      <em>进入样方核认 →</em>
+    </RouterLink>
+
     <div class="stat-row">
       <article v-for="item in stats" :key="item.label" class="stat-card">
         <span class="stat-label">{{ item.label }}</span>
